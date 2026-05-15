@@ -1,0 +1,1709 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Lumière Studio — Thiết Kế Website Cao Cấp Cho Doanh Nghiệp</title>
+<meta name="description" content="Chúng tôi thiết kế landing page và website chuyên nghiệp, tối ưu chuyển đổi, chuẩn SEO — giúp doanh nghiệp nhỏ trông như thương hiệu lớn."/>
+<meta name="keywords" content="thiết kế website, landing page, web design, doanh nghiệp nhỏ, SEO, thiết kế chuyên nghiệp"/>
+<meta name="author" content="Lumière Studio"/>
+<meta name="robots" content="index, follow"/>
+<meta property="og:type" content="website"/>
+<meta property="og:title" content="Lumière Studio — Thiết Kế Website Cao Cấp"/>
+<meta property="og:description" content="Landing page & website đẹp, chuyển đổi cao, ra mắt trong vài ngày — dành cho mọi doanh nghiệp nhỏ."/>
+<meta property="og:url" content="https://yourdomain.com"/>
+<meta property="og:image" content="https://yourdomain.com/og-image.jpg"/>
+<meta property="og:locale" content="vi_VN"/>
+<meta name="twitter:card" content="summary_large_image"/>
+<meta name="twitter:title" content="Lumière Studio — Thiết Kế Website Cao Cấp"/>
+<meta name="twitter:description" content="Landing page & website đẹp, chuyển đổi cao, ra mắt trong vài ngày."/>
+<link rel="canonical" href="https://yourdomain.com"/>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet"/>
+
+<style>
+/* ════════════════════════════════════════════════
+   LUMIÈRE STUDIO — PREMIUM BRAND UPGRADE
+   
+   BRAND IDENTITY (preserved & elevated):
+   ┌─────────────────────────────────────────┐
+   │  Navy   #1B2A4A → #162240 (deeper)      │
+   │  Gold   #C9A96E → gradient + glow       │
+   │  Emerald #3D6B5E → richer, more vivid   │
+   │  White  #FAFAF8 → pure, breathable      │
+   │  Beige  #F4F1EC → warm, luxury surface  │
+   └─────────────────────────────────────────┘
+   
+   FONT UPGRADE:
+   - Playfair Display (editorial, ultra-luxury serifs)
+   - Plus Jakarta Sans (modern premium grotesque)
+════════════════════════════════════════════════ */
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+:root {
+  /* ── Core Brand (same identity, elevated) ── */
+  --navy:         #162240;
+  --navy-mid:     #1D2E52;
+  --navy-light:   #253A66;
+  --navy-glow:    rgba(22, 34, 64, 0.12);
+
+  --gold:         #C9A96E;
+  --gold-bright:  #D4B87A;
+  --gold-light:   #E8CC96;
+  --gold-pale:    #F7EDD8;
+  --gold-dim:     #9A7B45;
+  --gold-grad:    linear-gradient(135deg, #C9A96E 0%, #E8CC96 50%, #C9A96E 100%);
+  --gold-glow:    rgba(201, 169, 110, 0.30);
+
+  --emerald:      #2E5F52;
+  --emerald-mid:  #3D6B5E;
+  --emerald-lt:   #4F8A7A;
+  --emerald-pale: #EBF5F2;
+
+  /* ── Neutrals ── */
+  --white:        #FFFFFF;
+  --off-white:    #FAFAF8;
+  --beige:        #F5F1EA;
+  --beige-2:      #EDE8DF;
+  --beige-3:      #E4DDD2;
+  --ink:          #0F1624;
+  --ink-2:        #1E2A3A;
+  --gray-dark:    #374151;
+  --gray:         #6B7280;
+  --gray-mid:     #9CA3AF;
+  --gray-lt:      #D1D5DB;
+  --gray-xlt:     #F3F4F6;
+
+  /* ── Semantic ── */
+  --border:       rgba(201, 169, 110, 0.20);
+  --border-navy:  rgba(22, 34, 64, 0.12);
+  --border-soft:  rgba(107, 114, 128, 0.12);
+
+  /* ── Shadows ── */
+  --sh-xs: 0 1px 2px rgba(15, 22, 36, 0.05);
+  --sh-sm: 0 2px 8px rgba(15, 22, 36, 0.07), 0 1px 2px rgba(15, 22, 36, 0.04);
+  --sh-md: 0 8px 24px rgba(15, 22, 36, 0.09), 0 2px 6px rgba(15, 22, 36, 0.05);
+  --sh-lg: 0 20px 56px rgba(15, 22, 36, 0.11), 0 6px 18px rgba(15, 22, 36, 0.06);
+  --sh-xl: 0 32px 80px rgba(15, 22, 36, 0.14), 0 12px 32px rgba(15, 22, 36, 0.08);
+  --sh-gold: 0 4px 24px rgba(201, 169, 110, 0.28);
+  --sh-gold-lg: 0 8px 40px rgba(201, 169, 110, 0.35);
+  --sh-navy: 0 8px 32px rgba(22, 34, 64, 0.25);
+
+  /* ── Layout ── */
+  --gap: clamp(80px, 9vw, 128px);
+  --max: 1200px;
+  --r-xs: 6px;
+  --r-sm: 10px;
+  --r:    14px;
+  --r-lg: 20px;
+  --r-xl: 28px;
+}
+
+/* ════ BASE ════ */
+html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+
+body {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  background: var(--off-white);
+  color: var(--ink);
+  font-weight: 400;
+  overflow-x: hidden;
+  line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Skip link */
+.skip-link {
+  position: absolute; top: -100%; left: 16px;
+  background: var(--navy); color: var(--white);
+  padding: 10px 20px; font-size: 13px; font-weight: 500;
+  z-index: 9999; text-decoration: none; border-radius: var(--r-sm);
+}
+.skip-link:focus { top: 16px; }
+
+/* ════ TYPOGRAPHY SYSTEM ════ */
+
+/* Headline — Playfair Display */
+.display {
+  font-family: 'Playfair Display', serif;
+  font-weight: 500; line-height: 1.06; letter-spacing: -0.025em;
+}
+.display-italic { font-style: italic; font-weight: 400; }
+
+/* Gold gradient text effect */
+.text-gold {
+  background: var(--gold-grad);
+  background-size: 200% 100%;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  animation: goldShimmer 4s ease-in-out infinite;
+}
+@keyframes goldShimmer {
+  0%, 100% { background-position: 0% 50%; }
+  50%       { background-position: 100% 50%; }
+}
+
+/* Underline accent — animated gold line */
+.text-underline {
+  position: relative; display: inline-block;
+}
+.text-underline::after {
+  content: '';
+  position: absolute; bottom: -4px; left: 0;
+  width: 100%; height: 2px;
+  background: var(--gold-grad);
+  border-radius: 2px;
+  transform: scaleX(0); transform-origin: left;
+  transition: transform 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+}
+.text-underline.visible-ul::after,
+.reveal.visible .text-underline::after { transform: scaleX(1); }
+
+/* Section label chip */
+.chip {
+  display: inline-flex; align-items: center; gap: 7px;
+  border-radius: 100px; font-size: 11px;
+  font-weight: 600; letter-spacing: 0.09em; text-transform: uppercase;
+  padding: 5px 14px; margin-bottom: 20px;
+}
+.chip-gold {
+  background: linear-gradient(135deg, rgba(201,169,110,0.14), rgba(232,204,150,0.10));
+  border: 1px solid rgba(201,169,110,0.32);
+  color: var(--gold-dim);
+}
+.chip-gold::before {
+  content: ''; width: 5px; height: 5px;
+  background: var(--gold); border-radius: 50%;
+}
+.chip-navy {
+  background: rgba(22,34,64,0.07);
+  border: 1px solid rgba(22,34,64,0.14);
+  color: var(--navy);
+}
+.chip-emerald {
+  background: rgba(61,107,94,0.09);
+  border: 1px solid rgba(61,107,94,0.22);
+  color: var(--emerald);
+}
+.chip-emerald::before {
+  content: ''; width: 5px; height: 5px;
+  background: var(--emerald-lt); border-radius: 50%;
+  animation: pulse 2.4s ease-in-out infinite;
+}
+@keyframes pulse { 0%,100% { opacity:1; transform: scale(1); } 50% { opacity:0.5; transform: scale(0.8); } }
+
+/* ════ BUTTON SYSTEM ════ */
+
+/* PRIMARY — Navy with depth */
+.btn-primary {
+  display: inline-flex; align-items: center; gap: 8px;
+  background: var(--navy); color: var(--white);
+  padding: 13px 26px; border-radius: var(--r);
+  font-size: 14px; font-weight: 600; letter-spacing: 0.01em;
+  text-decoration: none; border: none; cursor: pointer;
+  transition: all 0.28s cubic-bezier(0.4, 0, 0.2, 1);
+  box-shadow: var(--sh-sm), 0 0 0 0 rgba(22,34,64,0);
+  position: relative; overflow: hidden;
+}
+.btn-primary::before {
+  content: ''; position: absolute; inset: 0;
+  background: linear-gradient(135deg, rgba(255,255,255,0.07) 0%, transparent 60%);
+  opacity: 0; transition: opacity 0.28s;
+}
+.btn-primary:hover {
+  background: var(--navy-mid); transform: translateY(-2px);
+  box-shadow: var(--sh-navy);
+}
+.btn-primary:hover::before { opacity: 1; }
+.btn-primary svg { transition: transform 0.25s; }
+.btn-primary:hover svg { transform: translateX(4px); }
+
+/* GOLD — Gradient shimmer */
+.btn-gold {
+  display: inline-flex; align-items: center; gap: 8px;
+  background: linear-gradient(135deg, #C9A96E 0%, #DFC08A 50%, #C9A96E 100%);
+  background-size: 200% 100%;
+  color: var(--navy); font-weight: 700;
+  padding: 14px 30px; border-radius: var(--r);
+  font-size: 14px; letter-spacing: 0.01em;
+  text-decoration: none; border: none; cursor: pointer;
+  transition: all 0.35s cubic-bezier(0.4,0,0.2,1);
+  box-shadow: var(--sh-gold);
+  position: relative; overflow: hidden;
+}
+.btn-gold:hover {
+  background-position: 100% 0;
+  transform: translateY(-2px);
+  box-shadow: var(--sh-gold-lg);
+}
+.btn-gold svg { transition: transform 0.25s; }
+.btn-gold:hover svg { transform: translateX(4px); }
+
+/* OUTLINE NAVY */
+.btn-outline {
+  display: inline-flex; align-items: center; gap: 8px;
+  background: transparent; color: var(--navy);
+  padding: 12px 24px; border-radius: var(--r);
+  font-size: 14px; font-weight: 500;
+  text-decoration: none; border: 1.5px solid rgba(22,34,64,0.3);
+  transition: all 0.25s;
+}
+.btn-outline:hover { background: var(--navy); color: var(--white); border-color: var(--navy); box-shadow: var(--sh-sm); }
+
+/* GHOST ON DARK */
+.btn-ghost-white {
+  display: inline-flex; align-items: center; gap: 8px;
+  background: rgba(255,255,255,0.09);
+  border: 1px solid rgba(255,255,255,0.22);
+  color: rgba(255,255,255,0.85);
+  padding: 12px 24px; border-radius: var(--r);
+  font-size: 14px; font-weight: 500;
+  text-decoration: none; transition: all 0.25s;
+}
+.btn-ghost-white:hover { background: rgba(255,255,255,0.16); border-color: rgba(255,255,255,0.4); color: var(--white); }
+
+/* ════ NAVIGATION ════ */
+nav {
+  position: fixed; top: 0; left: 0; right: 0; z-index: 1000;
+  display: flex; justify-content: space-between; align-items: center;
+  padding: 22px 60px;
+  transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+}
+nav.scrolled {
+  padding: 14px 60px;
+  background: rgba(250, 250, 248, 0.94);
+  backdrop-filter: blur(24px); -webkit-backdrop-filter: blur(24px);
+  border-bottom: 1px solid var(--border-soft);
+  box-shadow: 0 1px 0 rgba(201,169,110,0.08), var(--sh-sm);
+}
+.nav-logo {
+  font-family: 'Playfair Display', serif;
+  font-size: 19px; font-weight: 600; letter-spacing: 0.04em;
+  color: var(--navy); text-decoration: none;
+  display: flex; align-items: center; gap: 10px;
+}
+.nav-logo-icon {
+  width: 32px; height: 32px; flex-shrink: 0;
+  background: var(--navy); border-radius: var(--r-sm);
+  display: flex; align-items: center; justify-content: center;
+  box-shadow: 0 2px 8px rgba(22,34,64,0.25);
+}
+.nav-logo-icon svg { width: 16px; height: 16px; fill: none; stroke: var(--gold-light); stroke-width: 1.75; }
+.nav-links { display: flex; gap: 4px; list-style: none; }
+.nav-links a {
+  font-size: 13px; font-weight: 500; color: var(--gray);
+  text-decoration: none; padding: 8px 13px; border-radius: var(--r-sm);
+  transition: all 0.2s; position: relative;
+}
+.nav-links a:hover { color: var(--navy); background: var(--beige); }
+.nav-links a[aria-current="true"] { color: var(--navy); background: var(--beige); }
+.nav-right { display: flex; align-items: center; gap: 10px; }
+.btn-nav-text {
+  font-size: 13px; font-weight: 500; color: var(--gray);
+  text-decoration: none; padding: 8px 14px; transition: color 0.2s;
+}
+.btn-nav-text:hover { color: var(--navy); }
+.btn-nav-cta {
+  display: inline-flex; align-items: center; gap: 7px;
+  background: var(--navy); color: var(--white);
+  padding: 10px 20px; border-radius: var(--r-sm);
+  font-size: 13px; font-weight: 600; letter-spacing: 0.01em;
+  text-decoration: none; border: none; cursor: pointer;
+  transition: all 0.25s; box-shadow: var(--sh-sm);
+}
+.btn-nav-cta:hover { background: var(--navy-mid); transform: translateY(-1px); box-shadow: var(--sh-navy); }
+
+/* Hamburger */
+.hamburger {
+  display: none; flex-direction: column; gap: 5px;
+  cursor: pointer; padding: 8px; border: none; background: none; border-radius: var(--r-sm);
+}
+.hamburger span { display: block; width: 22px; height: 1.5px; background: var(--navy); border-radius: 2px; transition: all 0.3s; }
+.hamburger.active span:nth-child(1) { transform: translateY(6.5px) rotate(45deg); }
+.hamburger.active span:nth-child(2) { opacity: 0; }
+.hamburger.active span:nth-child(3) { transform: translateY(-6.5px) rotate(-45deg); }
+
+/* Mobile menu */
+.mobile-menu {
+  display: none; position: fixed; inset: 0;
+  background: var(--off-white); z-index: 999;
+  flex-direction: column; align-items: center; justify-content: center; gap: 6px; padding: 40px;
+}
+.mobile-menu.open { display: flex; }
+.mobile-menu a {
+  font-family: 'Playfair Display', serif;
+  font-size: 34px; font-weight: 500; color: var(--navy);
+  text-decoration: none; padding: 10px 28px; width: 100%; text-align: center;
+  border-radius: var(--r); transition: all 0.2s;
+}
+.mobile-menu a:hover { color: var(--gold); background: var(--beige); }
+.mobile-cta-btn {
+  margin-top: 16px; font-family: 'Plus Jakarta Sans', sans-serif !important;
+  font-size: 16px !important; font-weight: 700 !important;
+  background: var(--navy) !important; color: var(--white) !important;
+  border-radius: var(--r) !important; padding: 16px 40px !important;
+}
+.mobile-close {
+  position: absolute; top: 22px; right: 22px;
+  width: 40px; height: 40px; border-radius: 50%;
+  background: var(--beige-2); border: none; cursor: pointer;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 18px; color: var(--gray); transition: all 0.2s;
+}
+.mobile-close:hover { background: var(--beige-3); color: var(--navy); }
+
+/* ════ HERO ════ */
+.hero {
+  min-height: 100vh;
+  background: linear-gradient(155deg, #0E1828 0%, #162240 40%, #1A2D50 75%, #16334A 100%);
+  display: flex; flex-direction: column; justify-content: center;
+  position: relative; overflow: hidden; padding-top: 86px;
+}
+
+/* Layered light effects */
+.hero-light-1 {
+  position: absolute; inset: 0; pointer-events: none;
+  background:
+    radial-gradient(ellipse 65% 70% at 78% 45%, rgba(201,169,110,0.11) 0%, transparent 60%),
+    radial-gradient(ellipse 40% 50% at 20% 80%, rgba(46,95,82,0.14) 0%, transparent 55%),
+    radial-gradient(ellipse 30% 40% at 15% 20%, rgba(201,169,110,0.06) 0%, transparent 50%);
+}
+/* Fine mesh grid */
+.hero-mesh {
+  position: absolute; inset: 0; pointer-events: none;
+  background-image:
+    linear-gradient(rgba(255,255,255,0.025) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255,255,255,0.025) 1px, transparent 1px);
+  background-size: 52px 52px;
+  mask-image: radial-gradient(ellipse 85% 85% at 50% 50%, black 20%, transparent 100%);
+}
+/* Glowing dot cluster */
+.hero-dots {
+  position: absolute; right: 5%; top: 15%; pointer-events: none;
+  display: grid; grid-template-columns: repeat(8, 1fr); gap: 18px;
+  opacity: 0.18;
+}
+.hero-dot {
+  width: 3px; height: 3px; background: var(--gold-light); border-radius: 50%;
+}
+
+.hero-inner {
+  max-width: var(--max); margin: 0 auto; width: 100%;
+  padding: 72px 60px 80px;
+  display: grid; grid-template-columns: 1fr 1fr; gap: 72px;
+  align-items: center; position: relative; z-index: 2;
+}
+.hero-eyebrow {
+  display: inline-flex; align-items: center; gap: 10px;
+  background: linear-gradient(135deg, rgba(201,169,110,0.15), rgba(232,204,150,0.08));
+  border: 1px solid rgba(201,169,110,0.28);
+  color: var(--gold-light); padding: 7px 16px; border-radius: 100px;
+  font-size: 11px; font-weight: 600; letter-spacing: 0.09em; text-transform: uppercase;
+  margin-bottom: 32px;
+  opacity: 0; animation: fadeUp 0.7s 0.1s forwards;
+}
+.eyebrow-pulse {
+  width: 6px; height: 6px; background: var(--gold); border-radius: 50%;
+  box-shadow: 0 0 6px var(--gold); animation: pulse 2s infinite;
+}
+
+/* Hero H1 — line-by-line reveal */
+.hero-title {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(46px, 5.4vw, 82px);
+  font-weight: 500; line-height: 1.04; letter-spacing: -0.03em;
+  color: var(--white); margin-bottom: 28px;
+}
+.hero-title .line { display: block; overflow: hidden; }
+.hero-title .li {
+  display: block; opacity: 0; transform: translateY(105%);
+  animation: lineReveal 0.9s cubic-bezier(0.77, 0, 0.18, 1) forwards;
+}
+.l1 .li { animation-delay: 0.18s; }
+.l2 .li { animation-delay: 0.32s; }
+.l3 .li { animation-delay: 0.46s; }
+@keyframes lineReveal { to { opacity: 1; transform: translateY(0); } }
+
+/* Gold shimmer on headline accent */
+.hero-accent {
+  font-style: italic;
+  background: linear-gradient(90deg, #C9A96E 0%, #F0D899 40%, #C9A96E 70%, #E8CC96 100%);
+  background-size: 300% 100%;
+  -webkit-background-clip: text; -webkit-text-fill-color: transparent;
+  background-clip: text;
+  animation: goldShimmer 3.5s ease-in-out infinite;
+  display: inline-block;
+}
+
+.hero-sub {
+  font-size: 16px; line-height: 1.78; font-weight: 300;
+  color: rgba(255,255,255,0.52); max-width: 420px; margin-bottom: 48px;
+  opacity: 0; animation: fadeUp 0.8s 0.62s forwards;
+}
+
+.hero-btns {
+  display: flex; align-items: center; gap: 14px; flex-wrap: wrap;
+  opacity: 0; animation: fadeUp 0.8s 0.78s forwards;
+}
+
+/* Hero social proof line */
+.hero-proof {
+  display: flex; align-items: center; gap: 14px;
+  margin-top: 28px;
+  opacity: 0; animation: fadeUp 0.8s 0.95s forwards;
+}
+.hero-proof-avatars { display: flex; }
+.hero-proof-av {
+  width: 26px; height: 26px; border-radius: 50%;
+  border: 2px solid rgba(255,255,255,0.15);
+  margin-left: -8px; display: flex; align-items: center; justify-content: center;
+  font-size: 10px; font-weight: 700; color: rgba(255,255,255,0.8);
+  background: rgba(255,255,255,0.1);
+}
+.hero-proof-av:first-child { margin-left: 0; }
+.hero-proof-text { font-size: 12px; color: rgba(255,255,255,0.42); }
+.hero-proof-text strong { color: rgba(255,255,255,0.72); font-weight: 600; }
+.hero-proof-sep { width: 1px; height: 14px; background: rgba(255,255,255,0.15); }
+.hero-proof-badge {
+  display: flex; align-items: center; gap: 5px;
+  font-size: 11px; color: rgba(255,255,255,0.45);
+}
+.hero-proof-badge svg { width: 12px; height: 12px; stroke: var(--gold); fill: none; stroke-width: 2; }
+
+/* Hero right — glassmorphism card */
+.hero-right {
+  opacity: 0; animation: fadeIn 1.2s 0.35s forwards;
+  position: relative;
+}
+.glass-card {
+  background: rgba(255,255,255,0.055);
+  border: 1px solid rgba(255,255,255,0.10);
+  border-radius: var(--r-xl);
+  backdrop-filter: blur(20px); -webkit-backdrop-filter: blur(20px);
+  padding: 28px; position: relative; overflow: hidden;
+  box-shadow:
+    0 32px 72px rgba(0,0,0,0.28),
+    inset 0 1px 0 rgba(255,255,255,0.10);
+}
+/* Gold rim light at top */
+.glass-card::before {
+  content: ''; position: absolute;
+  top: 0; left: 20%; right: 20%; height: 1px;
+  background: linear-gradient(90deg, transparent, var(--gold), transparent);
+  opacity: 0.7;
+}
+.card-chrome {
+  display: flex; align-items: center; gap: 8px; margin-bottom: 22px;
+}
+.card-chrome-dot { width: 9px; height: 9px; border-radius: 50%; }
+.card-chrome-title {
+  margin-left: auto; font-size: 10px; font-weight: 600;
+  letter-spacing: 0.09em; text-transform: uppercase;
+  color: rgba(255,255,255,0.32);
+}
+/* Progress rows */
+.prog-row { margin-bottom: 14px; }
+.prog-row:last-child { margin-bottom: 0; }
+.prog-label-row {
+  display: flex; justify-content: space-between; align-items: center;
+  margin-bottom: 7px;
+}
+.prog-label { font-size: 11px; color: rgba(255,255,255,0.42); }
+.prog-val { font-size: 11px; font-weight: 600; color: rgba(255,255,255,0.72); }
+.prog-track {
+  height: 6px; background: rgba(255,255,255,0.07);
+  border-radius: 100px; overflow: hidden;
+}
+.prog-fill {
+  height: 100%; border-radius: 100px;
+  width: 0%; animation: fillProg 1.5s cubic-bezier(0.4,0,0.2,1) forwards;
+}
+.prog-fill.delay-1 { animation-delay: 1.0s; }
+.prog-fill.delay-2 { animation-delay: 1.2s; }
+.prog-fill.delay-3 { animation-delay: 1.4s; }
+@keyframes fillProg { to { width: var(--w); } }
+.prog-gold { background: linear-gradient(90deg, #C9A96E, #E8CC96); }
+.prog-emerald { background: linear-gradient(90deg, #3D6B5E, #4F8A7A); }
+.prog-navy { background: linear-gradient(90deg, #1B2A4A, #253A66); }
+
+/* Mini stats grid */
+.mini-stats {
+  display: grid; grid-template-columns: 1fr 1fr;
+  gap: 10px; margin-top: 18px;
+}
+.mini-stat {
+  background: rgba(255,255,255,0.045);
+  border: 1px solid rgba(255,255,255,0.075);
+  border-radius: var(--r-sm); padding: 14px;
+}
+.mini-stat-val {
+  font-family: 'Playfair Display', serif;
+  font-size: 24px; font-weight: 500;
+  color: var(--white); line-height: 1; margin-bottom: 4px;
+}
+.mini-stat-label { font-size: 10px; color: rgba(255,255,255,0.35); }
+
+/* Floating badge */
+.float-badge {
+  position: absolute; top: -16px; right: 20px;
+  background: var(--emerald); color: var(--white);
+  font-size: 10px; font-weight: 700; letter-spacing: 0.06em;
+  padding: 6px 14px; border-radius: 100px;
+  display: flex; align-items: center; gap: 6px;
+  box-shadow: 0 4px 20px rgba(46,95,82,0.45);
+}
+.float-badge-dot { width: 5px; height: 5px; background: rgba(255,255,255,0.7); border-radius: 50%; }
+
+/* Card footer */
+.card-footer {
+  margin-top: 14px;
+  background: rgba(255,255,255,0.04);
+  border: 1px solid rgba(255,255,255,0.07);
+  border-radius: var(--r-sm); padding: 13px 16px;
+  display: flex; align-items: center; gap: 12px;
+}
+.card-footer-avatars { display: flex; }
+.cf-av {
+  width: 26px; height: 26px; border-radius: 50%;
+  border: 2px solid rgba(255,255,255,0.12); margin-left: -7px;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 9px; font-weight: 700; color: rgba(255,255,255,0.75);
+}
+.cf-av:first-child { margin-left: 0; }
+.card-footer-text { font-size: 11px; color: rgba(255,255,255,0.42); margin-left: 4px; }
+.card-footer-text strong { color: rgba(255,255,255,0.72); }
+
+/* Scroll hint */
+.scroll-hint {
+  position: absolute; bottom: 32px; left: 50%;
+  transform: translateX(-50%);
+  display: flex; flex-direction: column; align-items: center; gap: 7px;
+  opacity: 0; animation: fadeIn 0.8s 1.6s forwards;
+  color: rgba(255,255,255,0.25); font-size: 10px;
+  letter-spacing: 0.15em; text-transform: uppercase;
+}
+.scroll-hint-bar {
+  width: 1px; height: 36px;
+  background: linear-gradient(to bottom, rgba(201,169,110,0.5), transparent);
+  animation: scrollBar 2s ease-in-out infinite;
+}
+@keyframes scrollBar {
+  0%,100% { transform: scaleY(1); opacity:0.5; }
+  50% { transform: scaleY(1.3); opacity: 1; }
+}
+
+/* ════ TRUST BAR ════ */
+.trust-bar {
+  background: var(--white);
+  border-bottom: 1px solid var(--border-soft);
+  padding: 20px 60px;
+  display: flex; align-items: center; justify-content: center;
+  gap: 36px; flex-wrap: wrap;
+  box-shadow: 0 1px 0 rgba(201,169,110,0.06);
+}
+.trust-label {
+  font-size: 10px; font-weight: 600; letter-spacing: 0.12em;
+  text-transform: uppercase; color: var(--gray-mid);
+}
+.trust-divider { width: 1px; height: 18px; background: var(--border-soft); }
+.trust-name {
+  font-family: 'Playfair Display', serif;
+  font-size: 15px; font-weight: 500; letter-spacing: 0.04em;
+  color: var(--gray-mid); transition: color 0.25s; cursor: default;
+}
+.trust-name:hover { color: var(--navy); }
+
+/* ════ SECTION COMMON ════ */
+.section { padding: var(--gap) 60px; }
+.section-inner { max-width: var(--max); margin: 0 auto; }
+.section-header { max-width: 700px; }
+.section-title {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(34px, 3.8vw, 54px);
+  font-weight: 500; line-height: 1.08; letter-spacing: -0.02em;
+  color: var(--navy);
+}
+.section-title em { font-style: italic; font-weight: 400; }
+.section-sub {
+  font-size: 16px; line-height: 1.75; color: var(--gray);
+  font-weight: 300; margin-top: 14px;
+}
+.two-col-header {
+  display: grid; grid-template-columns: 1fr 1fr;
+  gap: 60px; align-items: end; margin-bottom: 60px;
+}
+
+/* ════ ABOUT ════ */
+#about { background: var(--beige); }
+.about-grid {
+  display: grid; grid-template-columns: 1fr 1fr;
+  gap: 80px; align-items: center;
+}
+.about-visual { position: relative; }
+.about-img {
+  aspect-ratio: 4/5; border-radius: var(--r-xl);
+  background: linear-gradient(145deg, var(--beige-2) 0%, var(--beige-3) 100%);
+  border: 1px solid var(--border-soft);
+  box-shadow: var(--sh-lg);
+  display: flex; align-items: center; justify-content: center;
+  overflow: hidden; position: relative;
+}
+.about-img::before {
+  content: ''; position: absolute; inset: 0;
+  background: linear-gradient(135deg, transparent 55%, rgba(201,169,110,0.07) 100%);
+}
+.about-img-label {
+  font-family: 'Playfair Display', serif;
+  font-size: 13px; letter-spacing: 0.2em; text-transform: uppercase;
+  color: var(--gray-lt); font-style: italic;
+}
+/* Corner accent */
+.about-corner {
+  position: absolute; bottom: -12px; right: -12px;
+  background: var(--white); border-radius: var(--r);
+  padding: 18px 22px; box-shadow: var(--sh-xl);
+  border: 1px solid var(--border-soft);
+  min-width: 175px;
+}
+.about-corner-label { font-size: 10px; font-weight: 600; letter-spacing: 0.09em; text-transform: uppercase; color: var(--gold-dim); margin-bottom: 4px; }
+.about-corner-val {
+  font-family: 'Playfair Display', serif;
+  font-size: 23px; font-weight: 500; color: var(--navy);
+  line-height: 1.1;
+}
+.about-corner-sub { font-size: 11px; color: var(--gray); margin-top: 3px; }
+
+.about-text .section-title { margin-bottom: 20px; }
+.about-text p { font-size: 15px; line-height: 1.85; color: var(--gray); margin-bottom: 16px; }
+.about-values {
+  display: grid; grid-template-columns: 1fr 1fr;
+  gap: 1px; background: var(--border-soft);
+  border: 1px solid var(--border-soft);
+  border-radius: var(--r); overflow: hidden; margin-top: 36px;
+}
+.av {
+  background: var(--white); padding: 22px 20px; transition: background 0.25s;
+}
+.av:hover { background: var(--off-white); }
+.av-label {
+  font-size: 10px; font-weight: 700; letter-spacing: 0.1em;
+  text-transform: uppercase; color: var(--gold-dim); margin-bottom: 6px;
+}
+.av-val { font-size: 14px; color: var(--ink-2); line-height: 1.5; }
+
+/* ════ SERVICES ════ */
+#services { background: var(--off-white); }
+.services-grid { display: grid; grid-template-columns: repeat(3,1fr); gap: 20px; }
+.s-card {
+  background: var(--white); border: 1px solid var(--border-soft);
+  border-radius: var(--r-xl); padding: 36px 32px;
+  position: relative; overflow: hidden;
+  transition: all 0.36s cubic-bezier(0.4,0,0.2,1);
+  cursor: default;
+}
+.s-card:hover {
+  border-color: var(--border);
+  box-shadow: var(--sh-lg); transform: translateY(-7px);
+}
+/* Gold top stripe on hover */
+.s-card::before {
+  content: ''; position: absolute;
+  top: 0; left: 0; right: 0; height: 3px;
+  background: linear-gradient(90deg, var(--navy), var(--gold));
+  opacity: 0; transition: opacity 0.36s;
+}
+.s-card:hover::before { opacity: 1; }
+.s-icon {
+  width: 52px; height: 52px; border-radius: var(--r-sm);
+  background: var(--beige); border: 1px solid var(--border-soft);
+  display: flex; align-items: center; justify-content: center;
+  margin-bottom: 26px; transition: all 0.3s;
+  box-shadow: var(--sh-xs);
+}
+.s-card:hover .s-icon { background: var(--navy); border-color: var(--navy); box-shadow: var(--sh-navy); }
+.s-icon svg { width: 22px; height: 22px; stroke: var(--navy); fill: none; stroke-width: 1.75; stroke-linecap: round; stroke-linejoin: round; transition: stroke 0.3s; }
+.s-card:hover .s-icon svg { stroke: var(--gold-light); }
+.s-num {
+  position: absolute; top: 28px; right: 28px;
+  font-family: 'Playfair Display', serif;
+  font-size: 44px; font-weight: 500;
+  color: rgba(107,114,128,0.09); line-height: 1; transition: color 0.3s;
+}
+.s-card:hover .s-num { color: rgba(201,169,110,0.13); }
+.s-title {
+  font-family: 'Playfair Display', serif;
+  font-size: 22px; font-weight: 500; color: var(--navy); margin-bottom: 12px;
+  transition: color 0.25s;
+}
+.s-card:hover .s-title { color: var(--ink); }
+.s-desc { font-size: 14px; line-height: 1.75; color: var(--gray); }
+.s-more {
+  display: inline-flex; align-items: center; gap: 6px;
+  margin-top: 24px; font-size: 13px; font-weight: 600;
+  color: var(--navy); text-decoration: none;
+  opacity: 0; transform: translateY(6px); transition: all 0.3s;
+}
+.s-card:hover .s-more { opacity: 1; transform: none; }
+.s-more svg { width: 14px; height: 14px; stroke: currentColor; fill: none; stroke-width: 2.5; transition: transform 0.2s; }
+.s-more:hover svg { transform: translateX(3px); }
+
+/* ════ STRIP ════ */
+.strip { background: var(--navy); display: flex; }
+.strip-item {
+  flex: 1; padding: 44px 36px;
+  border-right: 1px solid rgba(255,255,255,0.07);
+  display: flex; flex-direction: column; gap: 7px;
+  position: relative; overflow: hidden; transition: background 0.3s;
+}
+.strip-item:last-child { border-right: none; }
+.strip-item:hover { background: rgba(255,255,255,0.035); }
+.strip-item::after {
+  content: ''; position: absolute;
+  top: 0; left: 0; right: 0; height: 2px;
+  background: linear-gradient(90deg, var(--gold), transparent);
+  opacity: 0; transition: opacity 0.35s;
+}
+.strip-item:hover::after { opacity: 1; }
+.strip-word {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(26px, 2.8vw, 40px); font-weight: 500; font-style: italic;
+  color: var(--white); line-height: 1.1;
+}
+.strip-label { font-size: 11px; letter-spacing: 0.13em; text-transform: uppercase; color: rgba(255,255,255,0.36); }
+
+/* ════ PROCESS ════ */
+#process { background: var(--beige); }
+.process-grid { display: grid; grid-template-columns: repeat(4,1fr); gap: 20px; }
+.p-card {
+  background: var(--white); border: 1px solid var(--border-soft);
+  border-radius: var(--r-xl); padding: 36px 28px;
+  position: relative; overflow: hidden;
+  transition: all 0.35s cubic-bezier(0.4,0,0.2,1);
+}
+.p-card:hover { border-color: rgba(22,34,64,0.18); box-shadow: var(--sh-lg); transform: translateY(-4px); }
+.p-card-line {
+  position: absolute; top: 0; left: 0; right: 0; height: 3px;
+  background: linear-gradient(90deg, var(--navy), var(--emerald));
+  opacity: 0; transition: opacity 0.35s;
+}
+.p-card:hover .p-card-line { opacity: 1; }
+.p-step-row { display: flex; align-items: center; justify-content: space-between; margin-bottom: 28px; }
+.p-badge {
+  width: 34px; height: 34px; background: var(--navy);
+  border-radius: var(--r-xs); display: flex; align-items: center; justify-content: center;
+  font-size: 12px; font-weight: 700; color: var(--white);
+}
+.p-ghost {
+  font-family: 'Playfair Display', serif;
+  font-size: 52px; font-weight: 500;
+  color: rgba(107,114,128,0.07); line-height: 1;
+}
+.p-card:hover .p-ghost { color: rgba(201,169,110,0.10); }
+.p-title {
+  font-family: 'Playfair Display', serif;
+  font-size: 19px; font-weight: 500; color: var(--navy); margin-bottom: 10px;
+}
+.p-desc { font-size: 13px; line-height: 1.8; color: var(--gray); }
+
+/* ════ WHY US ════ */
+#why { background: var(--off-white); }
+.why-grid { display: grid; grid-template-columns: repeat(3,1fr); gap: 20px; }
+.w-card {
+  background: var(--white); border: 1px solid var(--border-soft);
+  border-radius: var(--r-xl); padding: 36px 32px;
+  transition: all 0.35s cubic-bezier(0.4,0,0.2,1);
+  position: relative; overflow: hidden;
+}
+.w-card:hover {
+  background: var(--navy); border-color: var(--navy);
+  box-shadow: var(--sh-navy); transform: translateY(-4px);
+}
+.w-card:hover .w-title { color: var(--white); }
+.w-card:hover .w-desc { color: rgba(255,255,255,0.5); }
+.w-card:hover .w-tag { color: var(--gold-light); border-color: rgba(201,169,110,0.25); }
+.w-card:hover .w-icon { background: rgba(255,255,255,0.08); border-color: rgba(255,255,255,0.12); }
+.w-card:hover .w-icon svg { stroke: var(--gold-light); }
+.w-card::after {
+  content: ''; position: absolute; bottom: 0; left: 0; right: 0; height: 2px;
+  background: linear-gradient(90deg, transparent, var(--gold), transparent);
+  transform: scaleX(0); transition: transform 0.5s ease;
+}
+.w-card:hover::after { transform: scaleX(1); }
+.w-icon {
+  width: 50px; height: 50px; background: var(--beige);
+  border: 1px solid var(--border-soft); border-radius: var(--r-sm);
+  display: flex; align-items: center; justify-content: center;
+  margin-bottom: 26px; transition: all 0.3s; box-shadow: var(--sh-xs);
+}
+.w-icon svg { width: 20px; height: 20px; stroke: var(--emerald); fill: none; stroke-width: 1.75; stroke-linecap: round; stroke-linejoin: round; transition: stroke 0.3s; }
+.w-title { font-family: 'Playfair Display', serif; font-size: 20px; font-weight: 500; color: var(--navy); margin-bottom: 11px; transition: color 0.3s; }
+.w-desc { font-size: 13px; line-height: 1.8; color: var(--gray); transition: color 0.3s; }
+.w-tag {
+  display: inline-block; margin-top: 20px;
+  font-size: 9px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase;
+  color: var(--emerald); border-bottom: 1px solid rgba(61,107,94,0.28);
+  padding-bottom: 2px; transition: all 0.3s;
+}
+
+/* ════ TESTIMONIALS ════ */
+#testimonials {
+  background: linear-gradient(160deg, #0E1828 0%, #162240 50%, #192B48 100%);
+  padding: var(--gap) 60px; position: relative; overflow: hidden;
+}
+#testimonials::before {
+  content: ''; position: absolute; inset: 0; pointer-events: none;
+  background:
+    radial-gradient(ellipse 50% 60% at 80% 30%, rgba(201,169,110,0.09) 0%, transparent 60%),
+    radial-gradient(ellipse 40% 50% at 15% 70%, rgba(46,95,82,0.12) 0%, transparent 55%);
+}
+.t-header { display: grid; grid-template-columns: 1fr 1fr; gap: 60px; align-items: end; margin-bottom: 60px; position: relative; z-index: 1; }
+.t-header .section-title { color: var(--white); }
+.t-header .section-title em { color: var(--gold-light); }
+.t-header .section-sub { color: rgba(255,255,255,0.42); }
+.t-header .chip-gold { background: rgba(201,169,110,0.12); border-color: rgba(201,169,110,0.28); color: var(--gold-light); }
+.t-grid { display: grid; grid-template-columns: repeat(3,1fr); gap: 20px; position: relative; z-index: 1; }
+.t-card {
+  background: rgba(255,255,255,0.052);
+  border: 1px solid rgba(255,255,255,0.09);
+  border-radius: var(--r-xl); padding: 32px;
+  display: flex; flex-direction: column; gap: 22px;
+  transition: all 0.35s cubic-bezier(0.4,0,0.2,1);
+  position: relative; overflow: hidden;
+}
+.t-card::before {
+  content: ''; position: absolute;
+  top: 0; left: 15%; right: 15%; height: 1px;
+  background: linear-gradient(90deg, transparent, rgba(201,169,110,0.4), transparent);
+  opacity: 0; transition: opacity 0.35s;
+}
+.t-card:hover {
+  background: rgba(255,255,255,0.08); border-color: rgba(255,255,255,0.14);
+  transform: translateY(-5px); box-shadow: 0 24px 60px rgba(0,0,0,0.3);
+}
+.t-card:hover::before { opacity: 1; }
+.t-stars { display: flex; gap: 3px; }
+.t-star { width: 13px; height: 13px; fill: var(--gold); }
+.t-quote {
+  font-family: 'Playfair Display', serif;
+  font-size: 18px; font-weight: 400; font-style: italic;
+  line-height: 1.65; color: rgba(255,255,255,0.82); flex: 1;
+}
+.t-author { display: flex; align-items: center; gap: 13px; }
+.t-av {
+  width: 40px; height: 40px; border-radius: 50%;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 13px; font-weight: 700; flex-shrink: 0;
+  border: 2px solid rgba(255,255,255,0.12);
+}
+.t-name { font-size: 13px; font-weight: 600; color: rgba(255,255,255,0.88); }
+.t-role { font-size: 11px; color: rgba(255,255,255,0.36); margin-top: 1px; }
+
+/* ════ FAQ ════ */
+#faq { background: var(--beige); }
+.faq-layout { display: grid; grid-template-columns: 1fr 1.45fr; gap: 100px; align-items: start; }
+.faq-sticky { position: sticky; top: 100px; }
+.faq-sticky .section-title { margin-bottom: 16px; }
+.faq-sticky .section-sub { margin-bottom: 32px; }
+.faq-list { display: flex; flex-direction: column; gap: 3px; }
+.faq-item {
+  background: var(--white); border: 1px solid var(--border-soft);
+  border-radius: var(--r); overflow: hidden;
+  transition: border-color 0.25s, box-shadow 0.25s;
+}
+.faq-item.open { border-color: var(--border); box-shadow: var(--sh-sm); }
+.faq-q {
+  width: 100%; display: flex; justify-content: space-between; align-items: center;
+  padding: 18px 22px; background: none; border: none; cursor: pointer;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 14px; font-weight: 500; color: var(--navy); text-align: left; gap: 14px;
+  transition: color 0.2s;
+}
+.faq-q:hover { color: var(--emerald); }
+.faq-icon {
+  width: 26px; height: 26px; flex-shrink: 0; border-radius: 50%;
+  background: var(--beige); border: 1px solid var(--border-soft);
+  display: flex; align-items: center; justify-content: center;
+  font-size: 17px; line-height: 1; color: var(--gray); font-weight: 300;
+  transition: all 0.3s;
+}
+.faq-item.open .faq-icon { background: var(--navy); border-color: var(--navy); color: var(--white); transform: rotate(45deg); }
+.faq-a {
+  font-size: 14px; line-height: 1.8; color: var(--gray);
+  max-height: 0; overflow: hidden; padding: 0 22px;
+  transition: max-height 0.42s ease, padding 0.3s;
+}
+.faq-item.open .faq-a { max-height: 240px; padding: 0 22px 18px; }
+
+/* ════ CONTACT ════ */
+#contact {
+  background: var(--off-white);
+  display: grid; grid-template-columns: 1fr 1.1fr;
+  gap: 80px; align-items: start;
+  padding: var(--gap) 60px; max-width: var(--max); margin: 0 auto;
+}
+.contact-left .section-title { margin-bottom: 14px; }
+.contact-left > p { font-size: 15px; line-height: 1.82; color: var(--gray); margin-bottom: 44px; }
+.c-info { display: flex; flex-direction: column; gap: 14px; }
+.c-row {
+  display: flex; align-items: center; gap: 14px;
+  padding: 14px 18px; border-radius: var(--r);
+  border: 1px solid var(--border-soft); background: var(--white);
+  transition: all 0.25s;
+}
+.c-row:hover { border-color: var(--border); box-shadow: var(--sh-sm); transform: translateX(3px); }
+.c-icon {
+  width: 40px; height: 40px; background: var(--beige);
+  border: 1px solid var(--border-soft); border-radius: var(--r-sm);
+  display: flex; align-items: center; justify-content: center; flex-shrink: 0;
+  transition: all 0.25s;
+}
+.c-row:hover .c-icon { background: var(--emerald-pale); border-color: rgba(61,107,94,0.2); }
+.c-icon svg { width: 16px; height: 16px; stroke: var(--emerald); fill: none; stroke-width: 1.75; stroke-linecap: round; stroke-linejoin: round; }
+.c-label { font-size: 10px; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; color: var(--gray-mid); }
+.c-val { font-size: 14px; color: var(--navy); font-weight: 500; }
+
+/* Form card */
+.form-card {
+  background: var(--white); border: 1px solid var(--border-soft);
+  border-radius: var(--r-xl); padding: 40px;
+  box-shadow: var(--sh-md);
+  position: relative; overflow: hidden;
+}
+/* Gold rim at top of form */
+.form-card::before {
+  content: ''; position: absolute;
+  top: 0; left: 20%; right: 20%; height: 2px;
+  background: linear-gradient(90deg, transparent, var(--gold), transparent);
+  opacity: 0.6;
+}
+.form-inner { display: flex; flex-direction: column; gap: 16px; }
+.form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+.fg { display: flex; flex-direction: column; gap: 6px; }
+.fl { font-size: 12px; font-weight: 600; color: var(--ink-2); letter-spacing: 0.01em; }
+.fi, .fs, .ft {
+  background: var(--off-white); border: 1.5px solid var(--border-soft);
+  border-radius: var(--r-sm); padding: 12px 15px;
+  font-family: 'Plus Jakarta Sans', sans-serif; font-size: 14px;
+  color: var(--ink); outline: none;
+  transition: border-color 0.22s, box-shadow 0.22s, background 0.22s;
+  appearance: none; -webkit-appearance: none;
+}
+.fi::placeholder, .ft::placeholder { color: var(--gray-lt); }
+.fi:focus, .fs:focus, .ft:focus {
+  border-color: var(--navy); background: var(--white);
+  box-shadow: 0 0 0 3px rgba(22,34,64,0.07);
+}
+.ft { resize: vertical; min-height: 108px; }
+.fs {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='10' height='7'%3E%3Cpath d='M1 1l4 4 4-4' stroke='%236B7280' stroke-width='1.5' fill='none'/%3E%3C/svg%3E");
+  background-repeat: no-repeat; background-position: right 14px center;
+  padding-right: 36px; cursor: pointer;
+}
+.fs option { background: var(--white); }
+.form-footer { display: flex; align-items: center; justify-content: space-between; gap: 14px; flex-wrap: wrap; margin-top: 4px; }
+.form-note { font-size: 12px; color: var(--gray-mid); display: flex; align-items: center; gap: 6px; }
+.submit-btn {
+  display: inline-flex; align-items: center; gap: 8px;
+  background: var(--navy); color: var(--white);
+  border: none; padding: 13px 28px; border-radius: var(--r);
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 14px; font-weight: 700; cursor: pointer;
+  transition: all 0.28s cubic-bezier(0.4,0,0.2,1);
+  box-shadow: var(--sh-sm); white-space: nowrap;
+}
+.submit-btn:hover { background: var(--navy-mid); transform: translateY(-2px); box-shadow: var(--sh-navy); }
+.form-success { display: none; text-align: center; padding: 48px 16px; }
+.form-success.show { display: block; }
+.success-icon {
+  width: 56px; height: 56px; border-radius: 50%;
+  background: var(--emerald-pale); display: flex; align-items: center; justify-content: center;
+  margin: 0 auto 20px;
+}
+.success-icon svg { width: 26px; height: 26px; stroke: var(--emerald); fill: none; stroke-width: 2; }
+.form-success h3 { font-family: 'Playfair Display', serif; font-size: 26px; color: var(--navy); margin-bottom: 10px; }
+.form-success p { font-size: 14px; color: var(--gray); }
+
+/* ════ CTA BAND ════ */
+#cta-band {
+  background: linear-gradient(135deg, var(--emerald) 0%, #26544A 55%, #1F4A41 100%);
+  padding: 96px 60px;
+  display: flex; flex-direction: column; align-items: center;
+  text-align: center; gap: 22px; position: relative; overflow: hidden;
+}
+#cta-band::before {
+  content: ''; position: absolute; inset: 0; pointer-events: none;
+  background-image:
+    linear-gradient(rgba(255,255,255,0.04) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255,255,255,0.04) 1px, transparent 1px);
+  background-size: 44px 44px;
+}
+#cta-band::after {
+  content: ''; position: absolute;
+  top: 0; left: 30%; right: 30%; height: 1px;
+  background: linear-gradient(90deg, transparent, rgba(201,169,110,0.5), transparent);
+}
+.cta-band-eyebrow {
+  background: rgba(255,255,255,0.10); border: 1px solid rgba(255,255,255,0.18);
+  color: rgba(255,255,255,0.72);
+  display: inline-flex; align-items: center; gap: 8px;
+  font-size: 10px; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase;
+  padding: 6px 16px; border-radius: 100px;
+  position: relative; z-index: 1;
+}
+.cta-band-title {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(36px, 4.5vw, 64px);
+  font-weight: 500; font-style: italic;
+  color: var(--white); line-height: 1.08;
+  position: relative; z-index: 1; max-width: 680px;
+}
+.cta-band-sub {
+  font-size: 15px; color: rgba(255,255,255,0.55);
+  max-width: 430px; line-height: 1.75;
+  position: relative; z-index: 1;
+}
+.cta-band-btns {
+  display: flex; align-items: center; gap: 14px; flex-wrap: wrap; justify-content: center;
+  position: relative; z-index: 1;
+}
+
+/* ════ FOOTER ════ */
+footer {
+  background: var(--navy); padding: 72px 60px 44px;
+}
+.footer-inner { max-width: var(--max); margin: 0 auto; }
+.footer-top {
+  display: grid; grid-template-columns: 2fr 1fr 1fr;
+  gap: 80px; padding-bottom: 56px;
+  border-bottom: 1px solid rgba(255,255,255,0.08);
+  margin-bottom: 40px;
+}
+.footer-logo {
+  font-family: 'Playfair Display', serif;
+  font-size: 21px; font-weight: 600; letter-spacing: 0.04em;
+  color: var(--white); margin-bottom: 14px;
+  display: flex; align-items: center; gap: 10px;
+}
+.footer-logo-icon {
+  width: 28px; height: 28px; background: var(--gold);
+  border-radius: var(--r-xs); display: flex; align-items: center; justify-content: center;
+}
+.footer-logo-icon svg { width: 14px; height: 14px; stroke: var(--navy); fill: none; stroke-width: 2.5; }
+.footer-desc { font-size: 14px; line-height: 1.78; color: rgba(255,255,255,0.33); max-width: 295px; }
+.footer-live {
+  display: inline-flex; align-items: center; gap: 7px;
+  margin-top: 20px; font-size: 10px; font-weight: 600;
+  letter-spacing: 0.08em; text-transform: uppercase;
+  color: rgba(255,255,255,0.45); background: rgba(61,107,94,0.18);
+  border: 1px solid rgba(61,107,94,0.32); border-radius: 100px; padding: 5px 12px;
+}
+.footer-live-dot { width: 5px; height: 5px; background: var(--emerald-lt); border-radius: 50%; animation: pulse 2.4s ease-in-out infinite; }
+.footer-col-heading {
+  font-size: 10px; font-weight: 700; letter-spacing: 0.12em;
+  text-transform: uppercase; color: rgba(255,255,255,0.28); margin-bottom: 20px;
+}
+.footer-links { list-style: none; display: flex; flex-direction: column; gap: 12px; }
+.footer-links a { font-size: 14px; color: rgba(255,255,255,0.42); text-decoration: none; transition: color 0.22s; }
+.footer-links a:hover { color: var(--white); }
+.footer-bottom {
+  display: flex; justify-content: space-between; align-items: center;
+}
+.footer-copy { font-size: 12px; color: rgba(255,255,255,0.2); }
+.footer-legal { display: flex; gap: 24px; }
+.footer-legal a { font-size: 12px; color: rgba(255,255,255,0.2); text-decoration: none; transition: color 0.22s; }
+.footer-legal a:hover { color: rgba(255,255,255,0.55); }
+
+/* ════ FLOATING BAR ════ */
+.float-bar {
+  position: fixed; bottom: 24px; left: 50%;
+  transform: translateX(-50%) translateY(20px);
+  background: rgba(15,22,36,0.96);
+  backdrop-filter: blur(24px); -webkit-backdrop-filter: blur(24px);
+  border: 1px solid rgba(255,255,255,0.09);
+  border-radius: 100px; padding: 11px 14px 11px 22px;
+  display: flex; align-items: center; gap: 18px;
+  opacity: 0; transition: all 0.4s cubic-bezier(0.4,0,0.2,1);
+  z-index: 500; white-space: nowrap;
+  box-shadow: 0 16px 48px rgba(0,0,0,0.3), 0 0 0 1px rgba(201,169,110,0.1);
+}
+.float-bar.show { opacity: 1; transform: translateX(-50%) translateY(0); }
+.float-dot { width: 6px; height: 6px; border-radius: 50%; background: var(--gold); box-shadow: 0 0 8px var(--gold); flex-shrink: 0; animation: pulse 2s infinite; }
+.float-text { font-size: 13px; color: rgba(255,255,255,0.5); font-weight: 400; }
+.float-cta {
+  background: var(--gold); color: var(--navy);
+  padding: 9px 20px; border-radius: 100px;
+  font-size: 12px; font-weight: 700; letter-spacing: 0.02em;
+  text-decoration: none; border: none; cursor: pointer;
+  transition: all 0.25s; box-shadow: var(--sh-gold);
+}
+.float-cta:hover { background: var(--gold-light); box-shadow: var(--sh-gold-lg); }
+
+/* ════ ANIMATIONS ════ */
+@keyframes fadeUp { from { opacity:0; transform: translateY(22px); } to { opacity:1; transform: none; } }
+@keyframes fadeIn  { from { opacity:0; } to { opacity:1; } }
+.reveal {
+  opacity: 0; transform: translateY(28px);
+  transition: opacity 0.78s ease, transform 0.78s ease;
+}
+.reveal-left {
+  opacity: 0; transform: translateX(-26px);
+  transition: opacity 0.78s ease, transform 0.78s ease;
+}
+.reveal-right {
+  opacity: 0; transform: translateX(26px);
+  transition: opacity 0.78s ease, transform 0.78s ease;
+}
+.reveal.visible, .reveal-left.visible, .reveal-right.visible {
+  opacity: 1; transform: none;
+}
+
+/* ════ RESPONSIVE ════ */
+@media (max-width: 1100px) {
+  .services-grid, .why-grid, .t-grid { grid-template-columns: repeat(2,1fr); }
+  .process-grid { grid-template-columns: repeat(2,1fr); }
+  .about-grid, .two-col-header, .t-header { grid-template-columns: 1fr; gap: 32px; }
+}
+@media (max-width: 900px) {
+  nav { padding: 16px 20px; }
+  nav.scrolled { padding: 12px 20px; }
+  .nav-links, .btn-nav-text { display: none; }
+  .hamburger { display: flex; }
+  .hero-inner { grid-template-columns: 1fr; padding: 56px 20px 80px; gap: 44px; }
+  .hero-right { display: none; }
+  .trust-bar { padding: 18px 20px; gap: 16px; }
+  .trust-divider { display: none; }
+  .section { padding: clamp(56px,9vw,88px) 20px; }
+  #testimonials { padding: clamp(56px,9vw,88px) 20px; }
+  #contact { grid-template-columns: 1fr; padding: clamp(56px,9vw,88px) 20px; gap: 44px; max-width: 100%; }
+  #cta-band { padding: 72px 20px; }
+  footer { padding: 56px 20px 36px; }
+  .footer-top { grid-template-columns: 1fr; gap: 36px; }
+  .footer-bottom { flex-direction: column; gap: 12px; text-align: center; }
+  .services-grid, .why-grid, .t-grid { grid-template-columns: 1fr; }
+  .process-grid { grid-template-columns: 1fr 1fr; }
+  .faq-layout { grid-template-columns: 1fr; gap: 40px; }
+  .faq-sticky { position: static; }
+  .strip { flex-direction: column; }
+  .strip-item { border-right: none; border-bottom: 1px solid rgba(255,255,255,0.07); }
+  .form-row { grid-template-columns: 1fr; }
+  .float-bar { width: calc(100% - 28px); border-radius: var(--r-lg); bottom: 14px; justify-content: space-between; }
+  .hero-btns { flex-direction: column; align-items: flex-start; }
+  .about-values { grid-template-columns: 1fr; }
+  .about-corner { position: static; margin-top: 16px; }
+  .form-card { padding: 24px 18px; }
+}
+@media (max-width: 480px) {
+  .process-grid { grid-template-columns: 1fr; }
+  .two-col-header { grid-template-columns: 1fr; }
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; }
+}
+</style>
+</head>
+<body>
+
+<a class="skip-link" href="#main-content">Bỏ qua điều hướng</a>
+
+<!-- ════ NAV ════ -->
+<nav id="nav" role="navigation" aria-label="Điều hướng chính">
+  <a class="nav-logo" href="#" aria-label="Lumière Studio — Trang chủ">
+    <div class="nav-logo-icon" aria-hidden="true">
+      <svg viewBox="0 0 24 24"><path d="M12 2l3 7h7l-5.5 4 2 7L12 16l-6.5 4 2-7L2 9h7z" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    </div>
+    Lumière Studio
+  </a>
+  <ul class="nav-links" role="list">
+    <li><a href="#about">Về Chúng Tôi</a></li>
+    <li><a href="#services">Dịch Vụ</a></li>
+    <li><a href="#process">Quy Trình</a></li>
+    <li><a href="#why">Điểm Khác Biệt</a></li>
+    <li><a href="#faq">FAQ</a></li>
+  </ul>
+  <div class="nav-right">
+    <a class="btn-nav-text" href="#testimonials">Phản hồi</a>
+    <a class="btn-nav-cta" href="#contact">
+      Đặt Lịch Miễn Phí
+      <svg width="12" height="12" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg>
+    </a>
+  </div>
+  <button class="hamburger" id="hamburger" aria-label="Mở menu" aria-expanded="false">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<!-- Mobile Menu -->
+<div class="mobile-menu" id="mobileMenu" role="dialog" aria-modal="true" aria-label="Menu điều hướng">
+  <button class="mobile-close" id="menuClose" aria-label="Đóng menu">✕</button>
+  <a href="#about" onclick="closeMobile()">Về Chúng Tôi</a>
+  <a href="#services" onclick="closeMobile()">Dịch Vụ</a>
+  <a href="#process" onclick="closeMobile()">Quy Trình</a>
+  <a href="#why" onclick="closeMobile()">Điểm Khác Biệt</a>
+  <a href="#testimonials" onclick="closeMobile()">Phản Hồi</a>
+  <a href="#faq" onclick="closeMobile()">FAQ</a>
+  <a href="#contact" onclick="closeMobile()" class="mobile-cta-btn">Đặt Lịch Miễn Phí →</a>
+</div>
+
+<main id="main-content">
+
+<!-- ════ HERO ════ -->
+<section class="hero" id="home" aria-label="Trang chủ">
+  <div class="hero-light-1" aria-hidden="true"></div>
+  <div class="hero-mesh" aria-hidden="true"></div>
+  <div class="hero-dots" aria-hidden="true">
+    <script>for(let i=0;i<64;i++) document.write('<div class="hero-dot"></div>');</script>
+  </div>
+
+  <div class="hero-inner">
+    <!-- Left content -->
+    <div>
+      <div class="hero-eyebrow">
+        <span class="eyebrow-pulse" aria-hidden="true"></span>
+        Thiết Kế Web Cao Cấp · Việt Nam
+      </div>
+      <h1 class="hero-title">
+        <span class="line l1"><span class="li">Doanh Nghiệp Của</span></span>
+        <span class="line l2"><span class="li">Bạn Xứng Đáng</span></span>
+        <span class="line l3"><span class="li"><span class="hero-accent">Website Đỉnh.</span></span></span>
+      </h1>
+      <p class="hero-sub">Chúng tôi thiết kế landing page và website sang trọng, tối ưu chuyển đổi, chuẩn SEO — giúp doanh nghiệp nhỏ thu hút khách hàng đúng đối tượng và tăng trưởng online.</p>
+      <div class="hero-btns">
+        <a class="btn-gold" href="#contact">
+          Đặt Lịch Tư Vấn Miễn Phí
+          <svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg>
+        </a>
+        <a class="btn-ghost-white" href="#services">Xem Dịch Vụ</a>
+      </div>
+      <div class="hero-proof">
+        <div class="hero-proof-avatars">
+          <div class="hero-proof-av" style="background:rgba(201,169,110,0.18)">V</div>
+          <div class="hero-proof-av" style="background:rgba(61,107,94,0.2)">A</div>
+          <div class="hero-proof-av" style="background:rgba(255,255,255,0.08)">L</div>
+          <div class="hero-proof-av" style="background:rgba(22,34,64,0.4)">+</div>
+        </div>
+        <span class="hero-proof-text"><strong>Hơn 20 doanh nghiệp</strong> đã tin tưởng</span>
+        <span class="hero-proof-sep" aria-hidden="true"></span>
+        <span class="hero-proof-badge">
+          <svg viewBox="0 0 24 24"><path d="M22 11.08V12a10 10 0 11-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+          Tư vấn miễn phí
+        </span>
+      </div>
+    </div>
+
+    <!-- Right — glass card -->
+    <div class="hero-right" aria-hidden="true">
+      <div class="float-badge"><span class="float-badge-dot"></span>Dự án đang hoạt động</div>
+      <div class="glass-card">
+        <div class="card-chrome">
+          <span class="card-chrome-dot" style="background:#FF5F57"></span>
+          <span class="card-chrome-dot" style="background:#FFBD2E"></span>
+          <span class="card-chrome-dot" style="background:#28C840"></span>
+          <span class="card-chrome-title">lumiere-studio.vn</span>
+        </div>
+        <div class="prog-row">
+          <div class="prog-label-row"><span class="prog-label">Tỷ lệ chuyển đổi</span><span class="prog-val">Đang tăng</span></div>
+          <div class="prog-track"><div class="prog-fill prog-gold delay-1" style="--w:74%"></div></div>
+        </div>
+        <div class="prog-row">
+          <div class="prog-label-row"><span class="prog-label">Tốc độ tải trang</span><span class="prog-val">Rất tốt</span></div>
+          <div class="prog-track"><div class="prog-fill prog-emerald delay-2" style="--w:89%"></div></div>
+        </div>
+        <div class="prog-row">
+          <div class="prog-label-row"><span class="prog-label">Điểm SEO</span><span class="prog-val">Xuất sắc</span></div>
+          <div class="prog-track"><div class="prog-fill prog-navy delay-3" style="--w:95%"></div></div>
+        </div>
+        <div class="mini-stats">
+          <div class="mini-stat">
+            <div class="mini-stat-val">100%</div>
+            <div class="mini-stat-label">Mobile Responsive</div>
+          </div>
+          <div class="mini-stat">
+            <div class="mini-stat-val">SEO</div>
+            <div class="mini-stat-label">Chuẩn kỹ thuật</div>
+          </div>
+        </div>
+      </div>
+      <div class="card-footer">
+        <div class="card-footer-avatars">
+          <div class="cf-av" style="background:rgba(201,169,110,0.2);color:#C9A96E">V</div>
+          <div class="cf-av" style="background:rgba(61,107,94,0.2);color:#4F8A7A">A</div>
+          <div class="cf-av" style="background:rgba(255,255,255,0.08)">+</div>
+        </div>
+        <span class="card-footer-text"><strong>Hơn 20 khách hàng</strong> đang được hỗ trợ</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="scroll-hint" aria-hidden="true">
+    <span>Cuộn xuống</span>
+    <div class="scroll-hint-bar"></div>
+  </div>
+</section>
+
+<!-- ════ TRUST BAR ════ -->
+<div class="trust-bar" aria-label="Khách hàng tin dùng">
+  <span class="trust-label">Tin dùng bởi</span>
+  <div class="trust-divider" aria-hidden="true"></div>
+  <span class="trust-name">Salon Ngọc Ánh</span>
+  <div class="trust-divider" aria-hidden="true"></div>
+  <span class="trust-name">Nhà Hàng Phong Vị</span>
+  <div class="trust-divider" aria-hidden="true"></div>
+  <span class="trust-name">Tư Vấn Minh Đức</span>
+  <div class="trust-divider" aria-hidden="true"></div>
+  <span class="trust-name">Coach Linh Tâm</span>
+  <div class="trust-divider" aria-hidden="true"></div>
+  <span class="trust-name">Studio Hà Nội</span>
+</div>
+
+<!-- ════ ABOUT ════ -->
+<section class="section" id="about" aria-labelledby="about-h">
+  <div class="section-inner">
+    <div class="about-grid">
+      <div class="about-visual reveal-left">
+        <div class="about-img" role="img" aria-label="Hình ảnh về chúng tôi">
+          <span class="about-img-label">Ảnh Của Bạn</span>
+        </div>
+        <div class="about-corner">
+          <div class="about-corner-label">Cam Kết</div>
+          <div class="about-corner-val">Chất lượng</div>
+          <div class="about-corner-sub">Không thỏa hiệp với kết quả</div>
+        </div>
+      </div>
+      <div class="about-text reveal-right" style="transition-delay:0.12s">
+        <div class="chip chip-navy">Về Chúng Tôi</div>
+        <h2 class="section-title" id="about-h">
+          Chúng Tôi Là Ai<br>
+          <em class="text-gold">& Làm Gì</em>
+        </h2>
+        <br>
+        <p>Lumière Studio là studio thiết kế website chuyên biệt cho các doanh nghiệp nhỏ muốn có diện mạo online chuyên nghiệp, sang trọng — mà không cần ngân sách khổng lồ.</p>
+        <p>Mỗi dự án được chúng tôi xây dựng từ đầu, tối ưu cho mục tiêu kinh doanh thực tế của bạn — không template, không copy-paste, không làm qua loa.</p>
+        <div class="about-values">
+          <div class="av"><div class="av-label">Sứ Mệnh</div><div class="av-val">Mỗi doanh nghiệp xứng đáng có website đẳng cấp</div></div>
+          <div class="av"><div class="av-label">Phương Châm</div><div class="av-val">Đơn giản · Tinh tế · Hiệu quả</div></div>
+          <div class="av"><div class="av-label">Cam Kết</div><div class="av-val">Bạn sở hữu toàn bộ — không ràng buộc</div></div>
+          <div class="av"><div class="av-label">Hỗ Trợ</div><div class="av-val">Đồng hành sau khi ra mắt</div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ════ SERVICES ════ -->
+<section class="section" id="services" aria-labelledby="services-h">
+  <div class="section-inner">
+    <div class="two-col-header reveal">
+      <div>
+        <div class="chip chip-gold">Dịch Vụ</div>
+        <h2 class="section-title" id="services-h">Giải Pháp Cho<br><em>Mục Tiêu Của Bạn</em></h2>
+      </div>
+      <p class="section-sub">Mỗi dịch vụ được thiết kế xoay quanh doanh nghiệp, đối tượng khách hàng và mục tiêu tăng trưởng. Không gói cứng nhắc — chúng tôi xây dựng thứ bạn thực sự cần.</p>
+    </div>
+    <div class="services-grid" role="list">
+      <article class="s-card reveal" role="listitem">
+        <div class="s-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg></div>
+        <div class="s-num" aria-hidden="true">01</div>
+        <h3 class="s-title">Landing Page</h3>
+        <p class="s-desc">Trang đơn tập trung cao độ vào chuyển đổi — biến người xem thành khách đặt lịch. Tối ưu mobile, tốc độ tải nhanh và chuẩn SEO ngay từ ngày đầu.</p>
+        <a class="s-more" href="#contact" aria-label="Tìm hiểu thêm về Landing Page">Tìm hiểu thêm <svg viewBox="0 0 16 16"><path d="M3 8h10M9 4l4 4-4 4"/></svg></a>
+      </article>
+      <article class="s-card reveal" style="transition-delay:0.1s" role="listitem">
+        <div class="s-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z"/><path d="M9 22V12h6v10"/></svg></div>
+        <div class="s-num" aria-hidden="true">02</div>
+        <h3 class="s-title">Website Đầy Đủ</h3>
+        <p class="s-desc">Website nhiều trang xây dựng xung quanh câu chuyện thương hiệu. Trang chủ, Giới thiệu, Dịch vụ, Liên hệ — được thiết kế để tạo cảm giác premium và chuyên nghiệp.</p>
+        <a class="s-more" href="#contact" aria-label="Tìm hiểu thêm về Website Đầy Đủ">Tìm hiểu thêm <svg viewBox="0 0 16 16"><path d="M3 8h10M9 4l4 4-4 4"/></svg></a>
+      </article>
+      <article class="s-card reveal" style="transition-delay:0.2s" role="listitem">
+        <div class="s-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M11 4H4a2 2 0 00-2 2v14a2 2 0 002 2h14a2 2 0 002-2v-7"/><path d="M18.5 2.5a2.121 2.121 0 013 3L12 15l-4 1 1-4 9.5-9.5z"/></svg></div>
+        <div class="s-num" aria-hidden="true">03</div>
+        <h3 class="s-title">Làm Mới Website</h3>
+        <p class="s-desc">Đã có website nhưng trông lỗi thời? Chúng tôi thiết kế lại phù hợp với tham vọng hiện tại — nhanh, gọn, tối ưu chuyển đổi và chuẩn thẩm mỹ 2025.</p>
+        <a class="s-more" href="#contact" aria-label="Tìm hiểu thêm về Làm Mới Website">Tìm hiểu thêm <svg viewBox="0 0 16 16"><path d="M3 8h10M9 4l4 4-4 4"/></svg></a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ════ STRIP ════ -->
+<div class="strip" aria-hidden="true">
+  <div class="strip-item reveal"><span class="strip-word">Nhanh</span><span class="strip-label">Ra Mắt & Triển Khai</span></div>
+  <div class="strip-item reveal" style="transition-delay:0.08s"><span class="strip-word">Sạch</span><span class="strip-label">Code & Cấu Trúc</span></div>
+  <div class="strip-item reveal" style="transition-delay:0.16s"><span class="strip-word">Mobile</span><span class="strip-label">Ưu Tiên Thiết Kế</span></div>
+  <div class="strip-item reveal" style="transition-delay:0.24s"><span class="strip-word">SEO</span><span class="strip-label">Sẵn Sàng Ngay Từ Đầu</span></div>
+</div>
+
+<!-- ════ PROCESS ════ -->
+<section class="section" id="process" aria-labelledby="process-h">
+  <div class="section-inner">
+    <div class="two-col-header">
+      <div class="reveal">
+        <div class="chip chip-emerald">Quy Trình</div>
+        <h2 class="section-title" id="process-h">Bước Đơn Giản,<br><em>Kết Quả Xuất Sắc</em></h2>
+      </div>
+      <p class="section-sub reveal" style="transition-delay:0.1s">Quy trình được tối ưu để bạn không phải chờ lâu và luôn biết mình đang ở bước nào trong hành trình.</p>
+    </div>
+    <div class="process-grid" role="list">
+      <div class="p-card reveal" role="listitem"><div class="p-card-line" aria-hidden="true"></div><div class="p-step-row"><div class="p-badge">01</div><div class="p-ghost" aria-hidden="true">01</div></div><h3 class="p-title">Đặt Lịch Tư Vấn</h3><p class="p-desc">Điền form hoặc liên hệ trực tiếp. Chúng tôi sắp xếp buổi tư vấn miễn phí 30 phút — không áp lực, không cam kết.</p></div>
+      <div class="p-card reveal" style="transition-delay:0.1s" role="listitem"><div class="p-card-line" aria-hidden="true"></div><div class="p-step-row"><div class="p-badge">02</div><div class="p-ghost" aria-hidden="true">02</div></div><h3 class="p-title">Lên Kế Hoạch Cùng Nhau</h3><p class="p-desc">Chúng tôi lắng nghe mục tiêu, nghiên cứu thị trường và xây dựng chiến lược thiết kế xoay quanh doanh nghiệp của bạn.</p></div>
+      <div class="p-card reveal" style="transition-delay:0.2s" role="listitem"><div class="p-card-line" aria-hidden="true"></div><div class="p-step-row"><div class="p-badge">03</div><div class="p-ghost" aria-hidden="true">03</div></div><h3 class="p-title">Chúng Tôi Xây Dựng</h3><p class="p-desc">Đội ngũ thiết kế và phát triển với độ chính xác cao. Bạn xem xét, chúng tôi tinh chỉnh — cho đến khi hoàn hảo.</p></div>
+      <div class="p-card reveal" style="transition-delay:0.3s" role="listitem"><div class="p-card-line" aria-hidden="true"></div><div class="p-step-row"><div class="p-badge">04</div><div class="p-ghost" aria-hidden="true">04</div></div><h3 class="p-title">Bạn Ra Mắt</h3><p class="p-desc">Chúng tôi triển khai và bàn giao toàn quyền sở hữu — kèm hướng dẫn và hỗ trợ để bạn không bao giờ bị bỏ lại.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ════ WHY US ════ -->
+<section class="section" id="why" aria-labelledby="why-h">
+  <div class="section-inner">
+    <div class="two-col-header">
+      <div class="reveal">
+        <div class="chip chip-navy">Điểm Khác Biệt</div>
+        <h2 class="section-title" id="why-h">Điều Tạo Nên<br><em>Sự Khác Biệt</em></h2>
+      </div>
+      <p class="section-sub reveal" style="transition-delay:0.1s">Chúng tôi không dùng template, không copy-paste. Mỗi dự án được xây dựng từ đầu cho một doanh nghiệp duy nhất — của bạn.</p>
+    </div>
+    <div class="why-grid" role="list">
+      <div class="w-card reveal" role="listitem"><div class="w-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg></div><h3 class="w-title">Chiến Lược Trước Tiên</h3><p class="w-desc">Mọi quyết định thiết kế đều dựa trên mục tiêu kinh doanh và khách hàng mục tiêu — không chỉ là trông đẹp.</p><span class="w-tag">Hướng Mục Tiêu</span></div>
+      <div class="w-card reveal" style="transition-delay:0.1s" role="listitem"><div class="w-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 8v4l3 3"/></svg></div><h3 class="w-title">Ra Mắt Nhanh</h3><p class="w-desc">Không kéo dài lê thê. Quy trình được tối ưu để website bạn ra mắt trong vài ngày, không phải vài tháng.</p><span class="w-tag">Triển Khai Nhanh</span></div>
+      <div class="w-card reveal" style="transition-delay:0.2s" role="listitem"><div class="w-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="5" y="2" width="14" height="20" rx="2"/><path d="M12 18h.01"/></svg></div><h3 class="w-title">Ưu Tiên Mobile</h3><p class="w-desc">Thiết kế cho điện thoại trước — vì đó là nơi khách hàng của bạn đang ở. Hoàn hảo trên mọi kích thước màn hình.</p><span class="w-tag">Responsive</span></div>
+      <div class="w-card reveal" style="transition-delay:0.1s" role="listitem"><div class="w-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M22 11.08V12a10 10 0 11-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg></div><h3 class="w-title">Bạn Sở Hữu Tất Cả</h3><p class="w-desc">Không đăng ký nền tảng của chúng tôi. Không ràng buộc. Code, tên miền, nội dung — hoàn toàn là của bạn từ ngày đầu.</p><span class="w-tag">Toàn Quyền</span></div>
+      <div class="w-card reveal" style="transition-delay:0.2s" role="listitem"><div class="w-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M21 15a2 2 0 01-2 2H7l-4 4V5a2 2 0 012-2h14a2 2 0 012 2z"/></svg></div><h3 class="w-title">Hỗ Trợ Trực Tiếp</h3><p class="w-desc">Bạn làm việc trực tiếp với chúng tôi — không qua trung gian, không outsource. Con người thực, trách nhiệm thực.</p><span class="w-tag">Tiếp Cận Trực Tiếp</span></div>
+      <div class="w-card reveal" style="transition-delay:0.3s" role="listitem"><div class="w-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg></div><h3 class="w-title">Chuẩn SEO</h3><p class="w-desc">Code sạch, tốc độ tải nhanh, metadata chuẩn cấu trúc — xây dựng để cho bạn khởi đầu tốt nhất trong bảng xếp hạng tìm kiếm.</p><span class="w-tag">Xếp Hạng Tốt</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ════ TESTIMONIALS ════ -->
+<section id="testimonials" aria-labelledby="t-h">
+  <div style="max-width:var(--max);margin:0 auto;padding:var(--gap) 60px;">
+    <div class="t-header">
+      <div class="reveal">
+        <div class="chip chip-gold">Phản Hồi Khách Hàng</div>
+        <h2 class="section-title" id="t-h">Khách Hàng Nói Gì<br><em>Về Chúng Tôi</em></h2>
+      </div>
+      <p class="section-sub reveal" style="transition-delay:0.1s">Những phản hồi thực tế từ các doanh nghiệp đã được chúng tôi đồng hành — đây là nơi bạn sẽ thấy tương lai của mình.</p>
+    </div>
+    <div class="t-grid" role="list">
+      <div class="t-card reveal" role="listitem"><div class="t-stars" aria-label="5 sao"><svg class="t-star" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg><svg class="t-star" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg><svg class="t-star" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg><svg class="t-star" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg><svg class="t-star" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg></div><p class="t-quote">"Website mới của tôi đẹp hơn mọi thứ tôi từng thấy trong ngành. Khách hàng liên tục khen ngợi và tôi nhận được nhiều yêu cầu đặt lịch hơn rõ rệt."</p><div class="t-author"><div class="t-av" style="background:rgba(201,169,110,0.2);color:#C9A96E">N</div><div><div class="t-name">Ngọc Ánh</div><div class="t-role">Chủ Salon, Hà Nội</div></div></div></div>
+      <div class="t-card reveal" style="transition-delay:0.12s" role="listitem"><div class="t-stars" aria-label="5 sao"><svg class="t-star" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg><svg class="t-star" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg><svg class="t-star" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg><svg class="t-star" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg><svg class="t-star" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg></div><p class="t-quote">"Chuyên nghiệp, tận tâm và thực sự quan tâm đến mục tiêu của tôi. Đội ngũ vượt mọi kỳ vọng ở mọi giai đoạn của dự án. Tôi sẽ tiếp tục hợp tác."</p><div class="t-author"><div class="t-av" style="background:rgba(61,107,94,0.2);color:#4F8A7A">M</div><div><div class="t-name">Minh Đức</div><div class="t-role">Tư Vấn Tài Chính, TP.HCM</div></div></div></div>
+      <div class="t-card reveal" style="transition-delay:0.24s" role="listitem"><div class="t-stars" aria-label="5 sao"><svg class="t-star" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg><svg class="t-star" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg><svg class="t-star" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg><svg class="t-star" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg><svg class="t-star" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg></div><p class="t-quote">"Landing page của tôi ra mắt trong đúng một tuần. Từ khi có website mới, lượng liên hệ từ khách hàng tiềm năng tăng rõ rệt — đáng từng đồng bỏ ra."</p><div class="t-author"><div class="t-av" style="background:rgba(22,34,64,0.25);color:#9CA3AF">L</div><div><div class="t-name">Linh Tâm</div><div class="t-role">Life Coach, Đà Nẵng</div></div></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ════ FAQ ════ -->
+<section class="section" id="faq" aria-labelledby="faq-h">
+  <div class="section-inner">
+    <div class="faq-layout">
+      <div class="faq-sticky reveal">
+        <div class="chip chip-navy">FAQ</div>
+        <h2 class="section-title" id="faq-h">Giải Đáp<br><em>Thắc Mắc</em></h2>
+        <p class="section-sub">Không thấy câu hỏi của bạn? Hãy liên hệ trực tiếp — chúng tôi phản hồi trong 24 giờ.</p>
+        <a class="btn-primary" href="#contact">Hỏi Trực Tiếp <svg width="13" height="13" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></a>
+      </div>
+      <div class="faq-list reveal" style="transition-delay:0.15s">
+        <div class="faq-item"><button class="faq-q" aria-expanded="false">Tôi bắt đầu như thế nào? <span class="faq-icon" aria-hidden="true">+</span></button><div class="faq-a" role="region">Chỉ cần điền form liên hệ bên dưới hoặc nhắn tin trực tiếp. Chúng tôi sẽ sắp xếp buổi tư vấn miễn phí 30 phút — không áp lực, không cam kết.</div></div>
+        <div class="faq-item"><button class="faq-q" aria-expanded="false">Phù hợp với loại hình doanh nghiệp nào? <span class="faq-icon" aria-hidden="true">+</span></button><div class="faq-a" role="region">Mọi doanh nghiệp nhỏ muốn có diện mạo online chuyên nghiệp — tiệm làm đẹp, nhà hàng, tư vấn, coaching, freelancer, cửa hàng bán lẻ... Bạn có doanh nghiệp, chúng tôi xây dựng trang cho bạn.</div></div>
+        <div class="faq-item"><button class="faq-q" aria-expanded="false">Chi phí thiết kế là bao nhiêu? <span class="faq-icon" aria-hidden="true">+</span></button><div class="faq-a" role="region">Mỗi dự án có chi phí khác nhau. Chúng tôi cung cấp báo giá tùy chỉnh sau buổi tư vấn miễn phí dựa trên những gì bạn thực sự cần — không có phí ẩn, không bao giờ.</div></div>
+        <div class="faq-item"><button class="faq-q" aria-expanded="false">Mất bao lâu để hoàn thành? <span class="faq-icon" aria-hidden="true">+</span></button><div class="faq-a" role="region">Hầu hết landing page sẵn sàng ra mắt trong vòng một tuần. Website đầy đủ thường mất 2–3 tuần. Chúng tôi thống nhất timeline ngay từ đầu để không có bất ngờ.</div></div>
+        <div class="faq-item"><button class="faq-q" aria-expanded="false">Tôi có thể tự cập nhật website không? <span class="faq-icon" aria-hidden="true">+</span></button><div class="faq-a" role="region">Có. Chúng tôi xây dựng mọi thứ để dễ cập nhật và hướng dẫn bạn cách thực hiện thay đổi. Chúng tôi cũng sẵn sàng hỗ trợ liên tục nếu bạn muốn để chúng tôi lo.</div></div>
+        <div class="faq-item"><button class="faq-q" aria-expanded="false">Có bao gồm tối ưu SEO không? <span class="faq-icon" aria-hidden="true">+</span></button><div class="faq-a" role="region">Mọi website chúng tôi xây dựng đều được tối ưu SEO kỹ thuật — tốc độ tải nhanh, code sạch, cấu trúc đúng chuẩn. Chúng tôi cũng cung cấp dịch vụ SEO bổ sung cho khách hàng muốn xếp hạng từ khóa cụ thể.</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ════ CONTACT ════ -->
+<section id="contact" aria-labelledby="contact-h">
+  <div class="contact-left reveal">
+    <div class="chip chip-emerald">Liên Hệ</div>
+    <h2 class="section-title" id="contact-h">Hãy Cùng Xây Dựng<br><em>Điều Gì Đó Tuyệt Vời</em></h2>
+    <p class="section-sub">Sẵn sàng mang lại cho doanh nghiệp của bạn diện mạo online xứng tầm? Đặt lịch tư vấn miễn phí ngay hôm nay.</p>
+    <div class="c-info">
+      <div class="c-row"><div class="c-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.8a19.79 19.79 0 01-3.07-8.63A2 2 0 012 0h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L6.09 7.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 14.92z"/></svg></div><div><div class="c-label">Điện Thoại</div><div class="c-val">+84 (0) 000 000 000</div></div></div>
+      <div class="c-row"><div class="c-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg></div><div><div class="c-label">Email</div><div class="c-val">xinchao@lumiere.vn</div></div></div>
+      <div class="c-row"><div class="c-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg></div><div><div class="c-label">Địa Chỉ</div><div class="c-val">Thành phố Hồ Chí Minh, Việt Nam</div></div></div>
+    </div>
+  </div>
+  <div class="reveal" style="transition-delay:0.15s">
+    <div class="form-card">
+      <div class="contact-form" id="contactForm" novalidate>
+        <div class="form-inner">
+          <div class="form-row">
+            <div class="fg"><label class="fl" for="firstName">Họ *</label><input class="fi" id="firstName" type="text" placeholder="Nguyễn" autocomplete="given-name" required/></div>
+            <div class="fg"><label class="fl" for="lastName">Tên *</label><input class="fi" id="lastName" type="text" placeholder="Văn An" autocomplete="family-name" required/></div>
+          </div>
+          <div class="fg"><label class="fl" for="email">Email *</label><input class="fi" id="email" type="email" placeholder="ban@example.com" autocomplete="email" required/></div>
+          <div class="fg"><label class="fl" for="phone">Số Điện Thoại</label><input class="fi" id="phone" type="tel" placeholder="+84 000 000 000" autocomplete="tel"/></div>
+          <div class="fg"><label class="fl" for="service">Dịch Vụ Quan Tâm</label><select class="fs" id="service"><option value="">Chọn dịch vụ</option><option>Landing Page</option><option>Website Đầy Đủ</option><option>Làm Mới Website</option><option>Khác</option></select></div>
+          <div class="fg"><label class="fl" for="budget">Ngân Sách Dự Kiến</label><select class="fs" id="budget"><option value="">Chọn khoảng ngân sách</option><option>Dưới 5 triệu VND</option><option>5 – 15 triệu VND</option><option>15 – 30 triệu VND</option><option>Trên 30 triệu VND</option></select></div>
+          <div class="fg"><label class="fl" for="message">Kể Về Doanh Nghiệp Của Bạn</label><textarea class="ft" id="message" placeholder="Mô tả ngắn về doanh nghiệp và những gì bạn muốn đạt được..."></textarea></div>
+          <div class="form-footer">
+            <span class="form-note">🔒 Thông tin của bạn được bảo mật hoàn toàn.</span>
+            <button class="submit-btn" type="button" onclick="submitForm()">
+              Đặt Lịch Miễn Phí
+              <svg width="13" height="13" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg>
+            </button>
+          </div>
+        </div>
+      </div>
+      <div class="form-success" id="formSuccess" role="alert">
+        <div class="success-icon"><svg viewBox="0 0 24 24"><path d="M22 11.08V12a10 10 0 11-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg></div>
+        <h3>Cảm Ơn Bạn!</h3>
+        <p>Chúng tôi sẽ liên hệ trong vòng 24 giờ để sắp xếp buổi tư vấn miễn phí.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ════ CTA BAND ════ -->
+<div id="cta-band">
+  <div class="cta-band-eyebrow">✦ Bắt Đầu Ngay Hôm Nay</div>
+  <h2 class="cta-band-title">Sẵn Sàng Khi Bạn Muốn.</h2>
+  <p class="cta-band-sub">Khách hàng tiếp theo của bạn đang tìm kiếm ngay lúc này. Hãy đảm bảo website của bạn sẵn sàng gây ấn tượng với họ.</p>
+  <div class="cta-band-btns">
+    <a class="btn-gold" href="#contact">Bắt Đầu Ngay — Miễn Phí <svg width="13" height="13" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></a>
+    <a class="btn-ghost-white" href="#services">Xem Dịch Vụ</a>
+  </div>
+</div>
+
+</main>
+
+<!-- ════ FOOTER ════ -->
+<footer role="contentinfo">
+  <div class="footer-inner">
+    <div class="footer-top">
+      <div>
+        <div class="footer-logo">
+          <div class="footer-logo-icon" aria-hidden="true"><svg viewBox="0 0 24 24" stroke="var(--navy)" fill="none" stroke-width="2.5"><path d="M12 2l3 7h7l-5.5 4 2 7L12 16l-6.5 4 2-7L2 9h7z" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+          Lumière Studio
+        </div>
+        <p class="footer-desc">Landing page và website cao cấp cho doanh nghiệp nhỏ muốn nổi bật, thu hút khách hàng tốt hơn và phát triển online.</p>
+        <div class="footer-live"><span class="footer-live-dot"></span>Đang nhận dự án mới</div>
+      </div>
+      <div>
+        <div class="footer-col-heading">Điều Hướng</div>
+        <ul class="footer-links">
+          <li><a href="#about">Về Chúng Tôi</a></li>
+          <li><a href="#services">Dịch Vụ</a></li>
+          <li><a href="#process">Quy Trình</a></li>
+          <li><a href="#why">Điểm Khác Biệt</a></li>
+          <li><a href="#testimonials">Phản Hồi</a></li>
+          <li><a href="#faq">Câu Hỏi Thường Gặp</a></li>
+        </ul>
+      </div>
+      <div>
+        <div class="footer-col-heading">Liên Hệ</div>
+        <ul class="footer-links">
+          <li><a href="tel:+84000000000">+84 (0) 000 000 000</a></li>
+          <li><a href="mailto:xinchao@lumiere.vn">xinchao@lumiere.vn</a></li>
+          <li><a href="#contact">Đặt Lịch Tư Vấn →</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p class="footer-copy">© 2026 Lumière Studio. Bảo lưu mọi quyền.</p>
+      <div class="footer-legal">
+        <a href="#">Chính Sách Bảo Mật</a>
+        <a href="#">Điều Khoản Dịch Vụ</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- ════ FLOATING BAR ════ -->
+<div class="float-bar" id="floatBar" role="complementary" aria-label="CTA nhanh">
+  <span class="float-dot" aria-hidden="true"></span>
+  <span class="float-text">Khách hàng tiếp theo đang tìm bạn.</span>
+  <a class="float-cta" href="#contact">Đặt Lịch Ngay</a>
+</div>
+
+<script>
+/* ── NAV ── */
+const nav = document.getElementById('nav');
+const floatBar = document.getElementById('floatBar');
+window.addEventListener('scroll', () => {
+  nav.classList.toggle('scrolled', scrollY > 44);
+  const heroH = document.querySelector('.hero').offsetHeight;
+  const ctop = document.getElementById('contact').getBoundingClientRect().top;
+  floatBar.classList.toggle('show', scrollY > heroH * 0.5 && ctop > 0);
+}, { passive: true });
+
+/* ── REVEAL ── */
+const obs = new IntersectionObserver(entries => {
+  entries.forEach(e => {
+    if (e.isIntersecting) { e.target.classList.add('visible'); obs.unobserve(e.target); }
+  });
+}, { threshold: 0.07, rootMargin: '0px 0px -30px 0px' });
+document.querySelectorAll('.reveal, .reveal-left, .reveal-right').forEach(el => obs.observe(el));
+
+/* ── SCROLL SPY ── */
+const spyObs = new IntersectionObserver(entries => {
+  entries.forEach(e => {
+    if (e.isIntersecting) {
+      document.querySelectorAll('.nav-links a').forEach(a => {
+        a.removeAttribute('aria-current');
+        if (a.getAttribute('href') === '#' + e.target.id) a.setAttribute('aria-current', 'true');
+      });
+    }
+  });
+}, { threshold: 0.35 });
+document.querySelectorAll('section[id]').forEach(s => spyObs.observe(s));
+
+/* ── FAQ ── */
+document.querySelectorAll('.faq-q').forEach(btn => {
+  btn.addEventListener('click', () => {
+    const item = btn.parentElement;
+    const isOpen = item.classList.contains('open');
+    document.querySelectorAll('.faq-item').forEach(i => {
+      i.classList.remove('open');
+      i.querySelector('.faq-q').setAttribute('aria-expanded', 'false');
+    });
+    if (!isOpen) { item.classList.add('open'); btn.setAttribute('aria-expanded', 'true'); }
+  });
+});
+
+/* ── MOBILE MENU ── */
+const hamburger = document.getElementById('hamburger');
+const mobileMenu = document.getElementById('mobileMenu');
+hamburger.addEventListener('click', () => {
+  const open = mobileMenu.classList.toggle('open');
+  hamburger.classList.toggle('active', open);
+  hamburger.setAttribute('aria-expanded', String(open));
+  document.body.style.overflow = open ? 'hidden' : '';
+});
+document.getElementById('menuClose').addEventListener('click', closeMobile);
+document.addEventListener('keydown', e => { if (e.key === 'Escape') closeMobile(); });
+function closeMobile() {
+  mobileMenu.classList.remove('open');
+  hamburger.classList.remove('active');
+  hamburger.setAttribute('aria-expanded', 'false');
+  document.body.style.overflow = '';
+}
+
+/* ── FORM ── */
+function submitForm() {
+  const first = document.getElementById('firstName').value.trim();
+  const email = document.getElementById('email').value.trim();
+  const ok = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email);
+  if (!first || !email || !ok) {
+    const id = !first ? 'firstName' : 'email';
+    const el = document.getElementById(id);
+    el.focus(); el.style.borderColor = '#DC2626';
+    el.style.boxShadow = '0 0 0 3px rgba(220,38,38,0.12)';
+    setTimeout(() => { el.style.borderColor = ''; el.style.boxShadow = ''; }, 2200);
+    return;
+  }
+  document.getElementById('contactForm').style.display = 'none';
+  document.getElementById('formSuccess').classList.add('show');
+}
+document.querySelectorAll('.fi,.ft').forEach(el => {
+  el.addEventListener('input', () => { el.style.borderColor = ''; el.style.boxShadow = ''; });
+});
+</script>
+</body>
+</html>
